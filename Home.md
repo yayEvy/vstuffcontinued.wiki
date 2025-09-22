@@ -2,10 +2,10 @@
 
 ### [Blocks](https://github.com/yayEvy/vstuffcontinued/wiki/Blocks)
 
-### [Items]()
+### [Items](https://github.com/yayEvy/vstuffcontinued/wiki/Items)
 
-### [Versions]()
+### [Versions](https://github.com/yayEvy/vstuffcontinued/wiki/Versions)
 
-### [Credits]()
+### [Credits](https://github.com/yayEvy/vstuffcontinued/wiki/Credits)
 
-### [What is a VStuff?]()
+### [What is a VStuff?](https://github.com/yayEvy/vstuffcontinued/wiki/)

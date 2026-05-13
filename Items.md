@@ -6,6 +6,6 @@
 
 ### [Rope Arrow] ()
 
-### [Rope Thrower]()
+### [Rope Thrower] ()
 
 ### [Expendable Assembler]()

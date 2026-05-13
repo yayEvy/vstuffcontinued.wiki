@@ -4,4 +4,8 @@
 
 ### [Rope Cutter](url)
 
+### [Rope Arrow] ()
+
+### [Rope Thrower]()
+
 ### [Expendable Assembler]()

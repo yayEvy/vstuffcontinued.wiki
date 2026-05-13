@@ -22,7 +22,7 @@
 
 ### Draconos
 
-### Eggs/gluttonyforeg
+### Eggs/gluttonyforeggs
 
 ### Izzy/nomadics1202
 

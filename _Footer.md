@@ -1,1 +1,1 @@
-   [Home](url)    .   [Github](url)   .   [Modrinth]()    .    [Discord]()   
+   [Home](https://github.com/yayEvy/vstuffcontinued/wiki)    .   [Github](url)   .   [Modrinth]()    .    [Discord]()   

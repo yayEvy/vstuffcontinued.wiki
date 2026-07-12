@@ -1,6 +1,6 @@
 # VStuff Items
 
-### [Rope](https://github.com/yayEvy/vstuffcontinued/wiki/Items/rope)
+### [Rope](url)
 
 ### [Rope Cutter](url)
 
